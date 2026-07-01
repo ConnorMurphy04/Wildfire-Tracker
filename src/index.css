@@ -13,3 +13,8 @@ html, body, #root {
   width: 100vw;
   position: relative;
 }
+
+.location-icon {
+  font-size: 2rem;
+  color: red;
+}
