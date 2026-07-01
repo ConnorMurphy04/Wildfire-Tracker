@@ -1,6 +1,6 @@
 import GoogleMapReact from 'google-map-react';
 
-const Map = ({ center, zoom }) => {
+const Map = ({ center = { lat: 37.7749, lng: -122.4194 }, zoom = 7 }) => {
   return (
     <div className="map">
         <GoogleMapReact
@@ -14,12 +14,5 @@ const Map = ({ center, zoom }) => {
   )
 }
 
-Map.defaultProps = {
-    center: {
-        lat: 37.7749,
-        lng: -122.4194
-    },
-    zoom: 7
-}
 
 export default Map
